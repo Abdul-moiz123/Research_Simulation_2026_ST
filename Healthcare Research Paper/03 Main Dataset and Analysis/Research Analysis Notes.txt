@@ -1,0 +1,29 @@
+HEALTHCARE SOFTWARE QUALITY RESEARCH NOTES
+30 October 2026
+
+Dataset: 100 provisionally eligible underlying defects from 148 screened OpenMRS Core reports, 2 March 2025 to 30 October 2026. Sources are linked in the workbook.
+
+Risk classification: 13 High, 74 Medium, 5 Low and 8 Uncertain. These are researcher-assisted classifications for author review, not two independent human assessments. High ratings use the conditional consequences stated in each row; actual patient harm is not established.
+
+Simulation: 216 scenario combinations vary the chronological training split, severity weights, priority quality, detection rate and difficulty of High-risk defects. Effort is 100 abstract units, not measured hours. Detection is modelled as 1-exp(-k*effort*difficulty). Uniform allocation is 12.5 units for each group. Risk allocation is 5 units per group plus 60 weighted units. All parameters are illustrative rather than empirically calibrated.
+
+Result: With earlier-evidence priorities, the expected number of High-risk detections improves in 60 of 72 scenarios and decreases in 12. Reversed priorities perform worse in all 72 stress-test scenarios. Flat priorities produce identical results in all 72 checks. Scenario proportions are not probabilities that the method succeeds.
+
+Base case: 70 earlier reports set priorities; 30 later reports evaluate them. Only 4 later defects are rated High. Expected High-risk detections are 1.251 for uniform allocation and 1.349 for risk-based allocation, a difference of 0.098 per run. These are exact model expectations, not observed testing outcomes. Earlier Monte Carlo sample means differ slightly because of random variation.
+
+Conclusion: This model provides conditional evidence, not proof that risk-based testing always works better. Results depend on classifications, sampling, priority quality and assumed detection behaviour.
+
+SPC: Do not interpret issue counts as true software failure rates. Inspection exposure and testing opportunity are unavailable, so control charts are not justified by this dataset.
+
+Next research work: acceptance-sampling illustration, final literature verification, and drafting the method and results. Confirm the AI scope/title with the teacher because this dataset does not demonstrate an AI-specific evaluation.
+
+FILES TO KEEP
+01 Study Planning: Healthcare_Study_Scope_Edited.docx
+02 Pilot Inspection: Pilot_Inspector_Updated.xlsx (20-report pilot record)
+03 Main Dataset and Analysis: Healthcare Software Quality Research.xlsx (latest master workbook)
+03 Main Dataset and Analysis: Research_Analysis_Notes.txt (this explanation)
+
+Keep your original submitted Research_Proposal.pdf in 01 Study Planning.
+Keep your original IEEE_Healthcare_Software_QC_Literature_Synthesis.pdf and the five original papers in 04 Literature.
+Older generated workbook versions need not be downloaded again. Retain copies already saved as backups if desired.
+
