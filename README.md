@@ -1,10 +1,5 @@
 # OpenMRS Testing Simulation
 
-From this folder, run:
+Run python -m pip install -r requirements.txt and python -m streamlit run app.py.
 
-    python -m pip install -r requirements.txt
-    python -m streamlit run app.py
-
-Select **Run simulation** to recompute 108 scenarios with the manuscript's Python script. The defaults reproduce the October baseline row of Table III for the 97-report cohort. Change the rating set to reproduce the other author rows. The app displays modeled expectations.
-
-For Streamlit Community Cloud, put this folder's contents at the root of a GitHub repository. In Community Cloud, select that repository and branch and set the main file path to `app.py`.
+Select Run simulation to recompute primary (347) and sensitivity (391) scenarios. Fixed chronological holdouts and four chronological validation blocks are available. The sensitivity cohort uses both reviewer labels separately. All detections are modeled expectations.

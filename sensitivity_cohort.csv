@@ -1,0 +1,392 @@
+﻿id,title,timestamp,group,provenance,primary,sensitivity,reference_severity,abdul_severity,ghulam_severity
+TRUNK-4027,"In the dictionary, if I translate the words into another language, the answers are displayed in the same language even though they are translated.",2013-07-27T00:43:35.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4035,Date Error on Updating Program Completion and Patient Program State,2013-08-05T15:25:05.000+1000,Patients encounters and programs,Historical expansion,No,Yes,,Medium,High
+TRUNK-4036,Retiring a Location also retires the location tag,2013-08-07T00:10:33.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4037,Retired location tags can still be selected when editing a location,2013-08-07T00:17:24.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4038,Location tree widget truncates location names with an apostrophe,2013-08-07T00:30:07.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4040,Preferred concept name tags converted improperly,2013-08-08T17:46:22.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4056,PatientService.savePatientIdentifier still requires location,2013-08-28T17:14:04.000+1000,Patients encounters and programs,Historical expansion,No,Yes,,Medium,Low
+TRUNK-4108,"Unable to remove Global Properties from ""Advanced Settings"" page",2013-09-26T01:33:13.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4113,Modify the ObsValidator to allow the storage of obs text larger than 50 chars,2013-10-06T07:07:01.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4114,Deletion of referenced role throws exception,2013-10-15T22:43:22.000+1100,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4116,Concept Service getDrugs(String phrase) should not return retired drugs,2013-10-25T04:50:44.000+1100,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4131,Coded concept broken with Most Recent Observation on dashboard,2013-11-01T22:02:16.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4134,ModuleActivator.started()/.contextRefreshed() not called when module is stopped/restarted or newly uploaded,2013-11-05T16:35:41.000+1100,Scheduling sessions and service lifecycle,Historical expansion,No,Yes,,Medium,Low
+TRUNK-4248, MarshallException while trying to create an Encounter,2013-12-03T16:50:03.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4160,ProgramWorkflowService.retireProgram always throws Exception,2013-12-05T20:01:58.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4161,Liquibase checksum error after TRUNK-4012,2013-12-05T22:47:50.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4166,Add error-checking for location attribute Regex-Validated Text,2013-12-10T23:00:38.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4168,Error When Saving Location with a Location Attribute,2013-12-11T02:04:54.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4171,Retired locations can be selected as a parent,2013-12-16T22:09:10.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4189,Unable to invoke getForms after adding FormField to containingAnyFormField,2013-12-22T00:27:22.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4200,201312201700-TRUNK-4138 fails,2014-01-02T20:03:00.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4210,mysql-connector-java v5.1.8 with mysql server v5.6 causes MySQLSyntaxErrorException ,2014-01-07T12:04:38.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4238,OpenmrsUtil.storeProperties should escape backslashes,2014-01-23T22:28:25.000+1100,API parsing and utilities,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4249,Ignore blank message codes,2014-02-05T20:14:09.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4250,Note: You can set your default locale message is messed up,2014-02-06T20:40:25.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4251,Patient dashboard issue when using french locale,2014-02-06T23:23:55.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4252,"Date fields are stored precise to the second in the DB, and MySQL 5.6 rounds milliseconds instead of truncating them",2014-02-07T01:27:36.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4253,PatientService.savePatient isn't threadsafe and can allow duplicate patient identifiers,2014-02-07T12:58:26.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,High,High,High
+TRUNK-4256,Inconsistency between inheritedRoles and childRoles of a role,2014-02-12T13:03:14.000+1100,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4257,Legacy banner on login page is only half-width of page in Chrome,2014-02-13T20:40:37.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4260,"Error while submitting empty form in the page: ""openmrs/admin/concepts/conceptSource.form""",2014-02-17T01:01:21.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4261,"Error while submitting empty form in the page: ""openmrs/admin/concepts/conceptReferenceTerm.form""",2014-02-17T01:05:11.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4267,AlertServiceImpl.notifySuperUsers throws exception for exceptions with short stack traces,2014-02-19T21:54:58.000+1100,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4268,Unable to delete(void) a patient in the page http://localhost:8080/openmrs/admin/patients/patient.form?patientId=patientid,2014-02-19T23:20:01.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4269,Unable to create the patient in create patient form in openmrs 1.11.x,2014-02-20T14:13:05.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4280,Obs date format differs in getValueAsString and setValueAsString,2014-02-27T10:20:46.000+1100,Observations and clinical data,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4285,Incorrect behavior of Person.getPersonName() and getPersonAddress() for a voided Person,2014-03-01T03:28:40.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4293,Possible to assign multiple values to one identifier type while creating a new Patient,2014-03-04T23:28:58.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4298,Unexpected Error pops up while navigating through the concepts,2014-03-05T04:27:01.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4307,Incomplete error message in implementation id form,2014-03-06T04:11:29.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4314,Should not allow saving a Person Attribute Type without a Format,2014-03-08T01:34:14.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4316,The delete button in the person form results into purging of person.,2014-03-09T04:26:30.000+1100,Patients encounters and programs,Historical expansion,No,Yes,,High,Medium
+TRUNK-4317,The person gets voided without supply of any delete reason,2014-03-09T04:28:46.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4319, The patient gets voided without supply of any delete reason ,2014-03-09T06:20:33.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4320,Cannot create runtime properties during first installation,2014-03-09T08:52:32.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4322,Patient program can be created even for a future enroll and complete dates,2014-03-10T02:37:34.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4323,Retired location attributes should not be shown when viewing location hierarchy; they should be marked as retired in the tree view,2014-03-11T19:28:56.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4324,"Patient names, birthdate, gender are not automatically filled when creating a new patient",2014-03-12T01:26:01.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4326,Permission errors when attempting to create openmrs-runtime.properties,2014-03-14T00:36:09.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4328,Datepicker requires two clicks for the year menu to remain visible,2014-03-17T21:50:29.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4329,"Null pointer exception when user hits upload, on add new module page, with no file chosen",2014-03-18T01:05:40.000+1100,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4334,Error upgrading to daily build,2014-03-28T00:08:54.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4338,"Don't show the ""Add Provider"" link for users that don't have the ""Manage Providers"" privilege",2014-04-03T01:01:27.000+1100,Access control and accounts,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4348,OpenmrsClassLoader chooses wrong ModuleClassLoader when one module name is a substring of another module name,2014-04-17T23:38:08.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4350,OpenmrsClassLoader may chose wrong ModuleClassLoader when one module name is a substring of another module name and there is a period in the name,2014-04-21T23:27:21.000+1000,Scheduling sessions and service lifecycle,Historical expansion,No,Yes,,Medium,Low
+TRUNK-4354,Retired Location Attributes are shown when editing a Location or adding a new Location,2014-04-25T00:31:25.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4360,links formatted incorrectly in help.jsp,2014-04-27T03:09:00.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4369,Short patient form does not populate URL variables or show person attributes,2014-05-07T16:50:18.000+1000,Patients encounters and programs,Historical expansion,No,Yes,,Medium,Low
+TRUNK-4393,Duplicate Concept Reference Terms should be allowed if one is retired,2014-06-06T21:14:58.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4414,DrugOrder.error.dosingInstructionsIsNullForDosingTypeOther is confusing,2014-07-01T17:18:54.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4427,Path to modules folder is incorrect,2014-07-15T23:14:00.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4457,Make User.hasRole() case insensitive.,2014-08-07T03:21:34.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4458,Default locale message is in English when you select the français locale,2014-08-07T19:53:22.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4459,HTML tags are shown on merge patient page,2014-08-07T20:42:28.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4463,dashboard.overview.showConcepts GP should either receiver spaces after/before each concept id or change the description to inform the user not to enter them,2014-08-11T15:48:05.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4464,java.lang.NullPointerException  when starting a scheduled task,2014-08-11T17:09:06.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4467,HTML displayed when viewing Scheduled Tasks,2014-08-12T00:27:00.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4468,Error when viewing patient form for deleted patients,2014-08-12T19:02:12.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4469,Don't allow a concept to reference itself as a coded answer,2014-08-13T00:17:54.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4471,The first time I try to save a concept it gives a spurious error about concept map type is required,2014-08-14T19:08:28.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4479,EncounterService.getEncounters should use Person not User for providers,2014-08-28T00:57:26.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4480,"Patient search yields ""No matching records found"" when there are matching records",2014-09-01T18:39:39.000+1000,Caching search and metadata,Historical expansion,No,Yes,,High,Medium
+TRUNK-4481,Mapping concept proposal to synonym can create duplicate concept names,2014-09-04T23:37:09.000+1000,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4482,Voided encounters shows in the current visit in patient header,2014-09-05T08:38:44.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4487,Module architecture fails to populate aware_of modules in ModuleClassLoader if they start in the wrong order,2014-09-12T05:33:54.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4490,EncounterValidator should validate presence of encounter type,2014-09-15T17:09:14.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4493,"Error when attempting to ""Start All"" modules",2014-09-20T17:54:58.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4496,Saving an order should not require sql level access privilege,2014-09-22T21:31:10.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4497,Hide or disable (option of selecting) a child role instead of throwing an error,2014-09-23T01:55:04.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4498,The API should not allow duplicate entries for an allergen,2014-09-26T20:37:41.000+1000,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4499,AddressTemplate should not display default when the changes are invalid,2014-09-26T21:51:23.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4500,Use of APIException not localized (mostly),2014-09-27T20:02:30.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4504,the value entered for short name field is set as a synonym after saving new or editted concept,2014-10-05T18:22:23.000+1100,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4506,Heading of the admin page should use the localized message,2014-10-06T02:53:35.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4509,Cannot edit concept description to empty,2014-10-06T19:40:23.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4513,"Upgrading to 1.9.7 generates map type ""NARROWER-THAN"" as default",2014-10-11T02:14:49.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4514,OpenMRS does not start if JVM is 1.8,2014-10-11T03:12:01.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4520,Cannot add synonym to a concept and error message is not helpful,2014-10-16T02:14:39.000+1100,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4523,Person attributes are not being displayed when viewing a voided person,2014-10-28T18:46:10.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4528,HTML Displayed on Patient Search results; Viewing results for '<b>smi</b>',2014-10-31T20:15:39.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4529,Prevent voiding a Person linked to Provider(s) and/or User(s) metadata ,2014-11-03T23:51:19.000+1100,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4530,ConceptService getDrugs doesnt search for drugs with concept names,2014-11-06T15:44:42.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4534,The scripts on the long patient form get broken if a patient has more than 10 identifiers,2014-11-08T01:57:12.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4538,AbstractHandler needs to delete the previous file when a complex obs is updated with a new value,2014-11-14T08:16:24.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4539,Object validation should enforce maximum length based on column length constraints in the DB,2014-11-14T21:12:53.000+1100,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4542,Add new role doesn't work on branch master,2014-11-19T19:04:16.000+1100,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4567,ConceptNumeric incorrectly copies collections,2014-12-30T20:35:52.000+1100,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4573,Improve migration of concept name tags to types,2015-01-09T01:31:38.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4576,Concept Dictionary CSV download - looping issue causes incorrect output,2015-01-18T21:52:14.000+1100,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4582,Adding a coded answer to the concept causes ConstraintViolationException,2015-01-26T20:25:29.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4630,"System default locale not in allowed_locales, causes AdminService error",2015-03-06T09:55:03.000+1100,Localisation and presentation,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4637,Temporary jarfiles not deleted,2015-03-12T10:20:00.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4647,Stored XSS in Patiend Address,2015-03-16T20:17:30.000+1100,Access control and accounts,Historical expansion,Yes,Yes,High,High,High
+TRUNK-4669,Blank Concept Information Page,2015-04-04T08:09:48.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4670,"The French version of the ""Create a New Patient"" page is only partially translated into French",2015-04-04T10:10:58.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4675,Italian Create Patient Label displayed in English,2015-04-11T06:40:02.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4687,NonUniqueObjectException when modifying a concept,2015-04-22T04:12:16.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4690,Orders.orderer column cannot be set to NOT NULL until after user to provider migration occurs,2015-04-28T02:13:48.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4693,Liquibase change set 201406152043 introduces an invalid foreign key,2015-04-29T01:59:07.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4720,Encounter search will not match on id unless it contains digits,2015-05-26T05:38:32.000+1000,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4724,BeanCreationException during spring application context refresh should stop loading of the application,2015-05-29T17:53:03.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4726,auto_update_database=true would not apply liquibase changesets,2015-06-03T19:43:04.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4729,EncounterType is missing changedBy and dateChanged fields,2015-06-10T03:20:08.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4731,Task throws and Exception error when stopping a related module,2015-06-10T20:35:16.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4745,UpdateFilter should not depend on InitializationFilter being initialized before it,2015-08-11T17:45:59.000+1000,Deployment configuration and upgrades,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4746,Default error handlers should display the appropriate error message,2015-08-13T17:34:10.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4752,User password should be validated before changing it,2015-09-03T23:56:16.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4763,List<ConceptSearchResult> getConcepts(String phrase... can return the same concept twice,2015-10-02T03:22:28.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4767,Application Data directory structure in Windows 10 causes install problem,2015-10-04T09:31:46.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4775,Upgrading to 1.10.3 will fail,2015-10-09T07:01:57.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4776,Incorrect Global Properties for CIEL,2015-10-10T22:37:36.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4793,obsValueField.tag has an invalid jstl expression,2015-11-13T08:19:19.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4796,Drug search with special characters in name throws exception,2015-11-24T14:03:21.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4800,Installer uses deprecated MySQL system variable,2015-12-06T06:33:09.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4803,Email pattern is wrong,2015-12-16T21:10:51.000+1100,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4813,SQLException during the initial setup on MySQL 5.7,2016-01-23T03:23:02.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4814,Error creating patient for large location IDs > 1000,2016-01-24T15:32:17.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4819,"Xstream serilaizer should ignore proxies, xml entities and disable spring EL support",2016-01-29T02:24:13.000+1100,Access control and accounts,Historical expansion,Yes,Yes,High,High,High
+TRUNK-4824,Concept Name Tag Validator throws a duplicate error for the same concept name tag,2016-02-04T20:34:30.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4831,Unvoid Patient Record ends up NullPointerException,2016-02-17T21:05:14.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4843,Slow Patient Search,2016-03-22T15:20:26.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4846,Concept search by ID displays double results,2016-04-01T03:22:35.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4848,NullPointerException at org.openmrs.web.WebUtil#normalizeLocale() ,2016-04-11T04:54:28.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4849,"NullPointerException at org.openmrs.util.Format#format(Date, Locale, Format.FORMAT_TYPE)",2016-04-11T05:34:19.000+1000,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4850,Module.getExtensions() does not call Module.expandExtensionNames() appropriately,2016-04-13T01:05:38.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4857,HibernatePatientSetDAO getObservations() method not including fromDate and toDate parameters,2016-04-16T10:27:44.000+1000,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4865,HL7ServiceImpl#resolveUserId should search for users by person name,2016-04-29T00:18:01.000+1000,API parsing and utilities,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4867,Do not allow person/patient to have death date before birth date,2016-05-01T04:15:54.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4868,Setting a deathdate does not call setDead(),2016-05-03T05:24:40.000+1000,Patients encounters and programs,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4869,Should not be able to set birth or death dates later than present date,2016-05-03T05:39:43.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4871,Installation wizard should redirect the user to the home page upon completion,2016-05-04T20:11:01.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4879,NullPointerException at org.openmrs.api.customdatatype.datatype.ConceptDatatype#doGetTextSummary,2016-05-07T09:24:27.000+1000,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4884,Concept.toString returns empty string for new concept - fails in validation error for concept attributes(in dev),2016-05-18T23:55:59.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4886,A missing required module should not prevent starting of other modules,2016-05-25T20:11:14.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4893,AND is not escaped in lucene query,2016-05-27T17:31:01.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4894,A module's failing to start should not prevent other modules from starting,2016-06-01T21:33:18.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4895,openmrs-lib-cache temp directories not being deleted,2016-06-07T01:36:45.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4897,Java Serialization incorrect for OpenMRS Objects,2016-06-18T14:37:58.000+1000,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4899,ModuleFileParser missing some validConfigVersions,2016-06-30T18:42:45.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4902,HibernateOrderDAO exception uses wrong message code,2016-07-14T22:56:25.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4913,Concept.hbm.xml not-null on optional changedBy,2016-08-08T15:06:21.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4922,ConceptDAO filters concepts only if results were found by fullTextQuery,2016-08-30T18:41:28.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4938,ConceptService.getConceptSourceByName privilege annotation wrong,2016-09-09T12:50:29.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4939,VisitValidator should ensure that the visit start date can't be before the birth date of the patient ,2016-09-11T22:46:26.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4940,Obs validator validates for empty value in parent obs which is to be voided ,2016-09-14T13:36:29.000+1000,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4942,Obs.dirty flag shouldn't be set for new Obs,2016-09-16T00:13:06.000+1000,Observations and clinical data,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4944,ObsService.saveObs makes obs with group members as dirty even when there is no change,2016-09-16T21:17:28.000+1000,Observations and clinical data,Historical expansion,No,Yes,,Low,Medium
+TRUNK-4945,Adding setmember to concept with retired set members either does not get added up or gets added in the wrong position,2016-09-19T12:49:24.000+1000,Caching search and metadata,Historical expansion,No,Yes,,Medium,Low
+TRUNK-4949,Patient Merge - HibernatePatientDAO - getDuplicatePatientsByAttributes - Not performing on large database,2016-09-28T12:20:43.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4953,ConceptSourceValidator doesnt fail on empty description,2016-10-03T21:12:58.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4954,ObsService.saveObs should throw a validation exception if the obs and its encounter point to different persons,2016-10-05T10:23:28.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4955,"Obs.setObsDateTime makes obs dirty even when date is not changed, since one date is of java.sql.timestamp type",2016-10-07T14:12:26.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4956,"ObsGroup is set as an immutable property on Obs that cannot be changed, but we are marking it null in obs.removeObsGroup",2016-10-08T19:19:45.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4963,Reload parent obs from db instead of manipulating hibernate session object,2016-10-13T19:02:14.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4965,Encounter with complex obs throws NullPointerException on save,2016-10-25T12:58:51.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4967,NPE in HibernateConceptDAO.isConceptNameDuplicate,2016-10-31T19:29:49.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4968,Non empty database should not fail when finishing database setup,2016-11-02T23:36:05.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-4970,Obs retrieval from the encounter should maintain the same order in which it is added,2016-11-05T13:09:37.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4973,Saving Existing Obs will not update formNamespaceAndPath,2016-11-26T21:39:58.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4977,ImageHandler.saveObs(Obs) to close outfile,2016-12-01T18:17:09.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-4984,TextHandler does not work,2016-12-15T20:10:39.000+1100,Observations and clinical data,Historical expansion,No,Yes,,Medium,High
+TRUNK-5009,Set HttpOnly for JSESSIONID cookie,2017-01-10T17:46:12.000+1100,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5016,Weak password message is not translated while the exception is raised,2017-01-18T17:12:07.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5017,Encounter.removeProvider fails if same provider has already been removed once before,2017-01-20T23:01:26.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5018,defaultLocale property of User is not updated to Context when the user is logged in,2017-01-23T15:27:10.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5019,Error Scenario in Obs Save : New child Obs not saving when entire Obs group is updated,2017-01-23T20:28:39.000+1100,Observations and clinical data,Historical expansion,No,Yes,,Medium,High
+TRUNK-5021,AllergenType includes some invalid options,2017-02-01T04:53:53.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5022,"Our spring MVC configuration treats everything after the dot as a file extension, even for things like web services",2017-02-02T05:31:42.000+1100,API parsing and utilities,Historical expansion,No,Yes,,Low,Medium
+TRUNK-5071,Fix performance of get concepts by mapping,2017-02-22T23:45:14.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5076,Deal with active lists which have no reactions,2017-02-27T02:07:28.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5089,PatientSearchCriteria doesn't load all the identifiers for the matched patients,2017-03-05T06:00:08.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5093,AbstractHandler allows blind rewriting of existing complex obs file,2017-03-07T10:49:17.000+1100,Observations and clinical data,Historical expansion,No,Yes,,Medium,High
+TRUNK-5110,encounter.getProvidersByRoles throws NPE where a provider does not have a role.,2017-03-10T18:39:17.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5112,Patient Merge encounter Obs group are not assigned properly.,2017-03-14T19:07:01.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,High,High,High
+TRUNK-5120,Unable to modify/edit a Program from OpenMRS admin,2017-03-21T16:40:06.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5121,Concept search does not work correctly when concept names contain underscores,2017-03-22T18:55:10.000+1100,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-5132,AlertValidator throws NotReadablePropertyException given null,2017-03-28T20:13:02.000+1100,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5133,Exclude activation.jar file from core,2017-03-29T09:58:56.000+1100,Deployment configuration and upgrades,Historical expansion,No,Yes,,Low,Medium
+TRUNK-5144,saving a coded concept throws exception,2017-04-11T14:48:56.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5145,Form name and retire_reason field sizes in database should match hibernate,2017-04-14T20:48:49.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5151,Code in voidRelationship is not executed due to BaseVoidHandler,2017-04-23T22:59:22.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5153,HibernateProviderDAO throws exception when given non existing ids,2017-04-25T02:27:34.000+1000,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5165,ConceptMapTypeEditor does not get object via uuid,2017-05-06T21:05:53.000+1000,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5166,ConceptReferenceTermEditor should get object via uuid,2017-05-06T21:06:16.000+1000,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5167,PersonEditor does not throw if Person not found,2017-05-06T21:18:17.000+1000,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5169,Saving PersonAttributeType breaks subsequent API calls (with NonUniqueObjectException),2017-05-18T21:12:48.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5171,UpgradeUtil should not use APIException that accesses MessageSourceService,2017-06-08T03:20:55.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5173,Add missing privileges on service methods,2017-06-14T23:45:41.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5183,Not able to save data of java.sql.Time data type,2017-07-03T11:45:44.000+1000,API parsing and utilities,Historical expansion,No,Yes,,Low,Medium
+TRUNK-5198,ObsService.getObs(int) should get complex obs data,2017-08-08T13:37:10.000+1000,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5202,Obs.setValueBoolean should not set value for non boolean concept,2017-08-10T14:08:46.000+1000,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5223,"Add New User always throws exception of null string pointer instead of returns blank ("""") character.",2017-09-18T17:29:29.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5228,"PatientProgram: If a program is completed, voidPatientState should set end date of previous state to date completed of program ",2017-11-03T03:01:33.000+1100,Patients encounters and programs,Historical expansion,No,Yes,,Low,Medium
+TRUNK-5229,"PatientProgram: If you transition to a new state when a program is complete, the state end date should be set to the completion date of the program",2017-11-03T03:03:13.000+1100,Patients encounters and programs,Historical expansion,No,Yes,,Low,Medium
+TRUNK-5230,"PatientProgram: When completing a program, the end date of the most recent state in each workflow should be set to the completion date of the program",2017-11-03T22:35:10.000+1100,Patients encounters and programs,Historical expansion,No,Yes,,Low,Medium
+TRUNK-5244,Possible SQL Injection,2017-12-10T07:39:29.000+1100,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5304,Upgrade from 1.10.6 to 1.11.8 fails because of inconsistent changeset,2018-01-06T09:11:47.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5359,Syntax error in HibernatePersonDAO search query,2018-02-20T18:33:12.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5362,Issue with method in EncounterService causing extreme slowness,2018-02-21T23:49:58.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5381,ModuleFileParser invalid config message is wrong,2018-03-25T20:37:10.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5386,Revert method signature of Cohort addMember(Integer) method,2018-03-31T06:02:16.000+1100,API parsing and utilities,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5391,Obs.setValueBoolean not functioning as intended,2018-04-16T05:07:17.000+1000,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5393,Make User Context capable of handling No location selection with Tree,2018-04-22T09:31:10.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5395,"PatientService getPatients(name, identifier, types, matchIdentifierExactly) does not restrict by identifierType",2018-04-28T05:50:13.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5396,"PatientService getPatients(name, identifier, types, matchIdentifierExactly) ignores matchIdentifierExactly parameter",2018-04-28T06:05:10.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5398,False Obs being unvoided along with Encounter when unvoiding Encounter,2018-05-03T23:22:41.000+1000,Observations and clinical data,Historical expansion,No,Yes,,Medium,High
+TRUNK-5407,Liquibase.xml files should be searched from all module jar files,2018-06-12T22:49:09.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5418,MessageService should support TLS,2018-08-17T18:32:36.000+1000,Deployment configuration and upgrades,Historical expansion,No,Yes,,Medium,Low
+TRUNK-5430,Form Search Criteria doesn't work as expected ,2018-09-12T18:25:35.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5432,SQL injection in BooleanConceptChangeSet#findConceptByName,2018-09-13T06:13:23.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5433,AddOnStartup annotation missing for condition and diagnosis related privileges,2018-10-05T07:01:59.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5483,"When updating an Obs, order property is lost",2019-02-07T08:46:22.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5658,Incorrect HQL syntax causes QuerySyntaxException,2019-09-10T07:40:10.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5659,Fix incorrect pre-conditions,2019-09-19T12:19:06.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5678,Classloading issues on OpenMRS installation and DB Upgrades,2019-11-02T15:33:03.000+1100,Deployment configuration and upgrades,Historical expansion,No,Yes,,Low,Medium
+TRUNK-5691,Updated Patient does not update Patient Date Changed,2019-12-12T01:48:30.000+1100,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5696,Patient search is broken for more than one identifier types,2020-01-23T09:32:03.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5721,Complex obs valueComplex should be more robust to String#split,2020-03-19T12:13:46.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5731,Ensure the Lucene index is upgraded,2020-04-27T01:38:16.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5736,Cannot delete user who has changed their password,2020-05-09T09:21:16.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5740,Cached concepts should fully load lazily loaded properties,2020-05-15T00:10:40.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5741,Out of date Lucene index causes pt search failure if pt deleted,2020-05-15T10:03:58.000+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5791,A Condition start date for a patient can be set to a date before the patient's birth date,2020-06-11T09:39:15.000+1000,Observations and clinical data,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5838,Improving the validateJavaVersion() method,2020-07-09T00:26:02.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5916,Boolean Like comparison not allowed in PostgreSQL,2020-08-10T19:08:02.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5969,Wrong default directory on Windows,2020-10-06T00:13:33.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5970,Encounter.getConditions and Encounter.removeCondition to handle voided conditions,2020-10-09T01:25:23.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5975,Error loading liquibase updates on Windows,2020-10-28T23:50:19.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5976,DropMillisecondsHibernateInterceptor throws java.lang.UnsupportedOperationException,2020-10-30T00:50:04.000+1100,API parsing and utilities,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-5977,getPatientOrPromotePerson leading to stack traces under some conditions,2020-11-07T02:34:55.000+1100,Patients encounters and programs,Historical expansion,No,Yes,,Low,Medium
+TRUNK-5994,Scheduler Service occasionally logs an error during startup or shutdown,2021-03-05T09:11:02.000+1100,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-5998,Missing database setup wizard variables,2021-03-24T09:53:00.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6001,Upgrade fails to 2.1+ running MySQL 5.7+ with saved cohorts,2021-04-12T23:59:27.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6008,HibernatePatientDAO.getDuplicatePatientsByAttributes throws SQLException,2021-06-24T08:18:50.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6041,Improper Restriction of XML External Entity Reference,2021-10-20T05:39:15.000+1100,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6043,Blind time-based SQL injection vulnerability,2021-10-30T07:00:51.000+1100,Access control and accounts,Historical expansion,Yes,Yes,High,High,High
+TRUNK-6044,"Avoid using MySQL reserved word ""rank"" as Column Name",2021-11-02T22:37:06.000+1100,Deployment configuration and upgrades,Historical expansion,No,Yes,,Medium,High
+TRUNK-6046,Failing to load advice should not mess up startup,2021-11-10T20:32:31.000+1100,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6055,Liquibase no longer logs to default loggers,2022-01-12T02:10:09.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6074,AuditableInterceptor should ignore unchanged detached entities,2022-04-06T02:11:35.000+1000,API parsing and utilities,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6077,OpenMRS 2.5+ unable to execute liquibase files outside of classpath,2022-04-21T12:35:14.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6078,Custom changeset classes in modules fail on 2.5.x+,2022-05-05T06:07:11.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6084,Patient Restore Failure,2022-06-09T02:56:03.000+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6135,Error parsing empty lockoutTimestamp string,2022-09-10T05:35:58.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6137,updateSearchIndexForType doesn't properly close connections,2022-09-19T01:14:30.000+1000,Caching search and metadata,Historical expansion,No,Yes,,Medium,Low
+TRUNK-6146,Incorrect ISO code for Khmer locale,2022-10-27T21:04:13.000+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6147,Secret question/answer are unusable after password change,2022-11-03T03:34:55.000+1100,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6148,javax mail API issue ,2022-11-07T15:45:20.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6153,Email messages are not sent with correct settings,2022-12-10T03:54:17.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6164,Unable to create new drug reference maps during drug creation,2023-03-02T11:06:05.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6165,ConceptService getConceptsByMapping should only return distinct concepts,2023-03-08T03:00:57.000+1100,Caching search and metadata,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6167,Condition does not retain all significant values on edit,2023-03-21T08:57:10.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6170,ConditionService getActiveConditions should consider all active statuses,2023-03-28T00:59:31.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6171,Address inconsistency issues with ConditionService,2023-03-29T03:08:27.000+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6173,Context.isAuthenticated should not throw an exception if userContext not set,2023-04-05T00:55:16.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6174,Module Service modules who's class cannot be found should be skipped,2023-04-16T00:03:29.000+1000,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6179,Authenticating should not override chosen location,2023-05-12T06:12:09.000+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6181,"The REST API reports ""he"" locales as ""iw""",2023-05-31T03:51:38.000+1000,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6205,Liquibase errors when upgrading from platform 2.3.3 to 2.6.3,2023-09-13T22:34:22.000+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6196,Email sending fails due to errors with velocity log configuration,2023-10-07T03:16:09.000+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6210,"Concept Searching should be ""diacritic-insensitive""",2023-11-07T05:20:01.000+1100,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-6218,Concept Validations should be more lenient with retired concepts,2024-01-30T03:52:11.290+1100,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6219,Unable to void and ObsGroup and all child observations,2024-01-31T03:59:36.909+1100,Observations and clinical data,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6220,"When setting the session locale from the user's default locale property, the default locale should be validated",2024-02-07T05:44:03.114+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6221,LocaleUtility should be updated to work with hyphens,2024-02-07T07:31:44.733+1100,Localisation and presentation,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6225,Excessive calls to DB on some endpoints when `layout.name.template` GP not set,2024-04-02T05:29:27.756+1100,Caching search and metadata,Historical expansion,No,Yes,,Low,Medium
+TRUNK-6226,Expansion of JAR files may be vulnerable to zip-slip,2024-04-09T01:23:26.061+1000,Access control and accounts,Historical expansion,No,Yes,,High,Medium
+TRUNK-6227,Get visits request performance issue,2024-04-12T22:35:04.380+1000,Patients encounters and programs,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6228,Protect admin credentials not working if username not set to admin,2024-04-25T22:17:44.853+1000,Access control and accounts,Historical expansion,Yes,Yes,High,High,High
+TRUNK-6244,Obs with numeric concept with `allowDecimal = false` shows value as decimal instead of int,2024-06-15T05:59:40.905+1000,Observations and clinical data,Historical expansion,Yes,Yes,Low,Low,Low
+TRUNK-6247," Merging Patients should, not copy, Patient Programs on ""losing"" patients",2024-07-16T23:54:54.613+1000,Patients encounters and programs,Historical expansion,No,Yes,,Medium,High
+TRUNK-6248,Backend  Docker image fail starting if curl command fails,2024-07-17T18:01:32.034+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6254,Require authorization for AlertService,2024-08-02T01:25:07.492+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6258,Fix privilege checks for DatabaseUpdater,2024-08-14T20:37:33.412+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6259,Require authentication for fetching privileges and roles,2024-08-14T23:57:25.327+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6261,Initialization filter does not serve scripts with an appropriate MIME-type,2024-08-16T04:09:40.486+1000,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6263,"Platform 2.7.0-SNAPSHOT is giving an APIException  ""A user context must first be passed to setUserContext()""",2024-09-06T17:31:25.409+1000,Scheduling sessions and service lifecycle,Historical expansion,No,Yes,,Medium,Low
+TRUNK-6265,Bugs in Concept.getPreferredName(Locale) method,2024-09-17T23:55:25.714+1000,Caching search and metadata,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6267,Fixing the java.util.ConcurrentModificationException on hasPrivilege method,2024-09-19T11:55:42.583+1000,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6274,Issues with Hibernate Envers Audit Table Generation for Specific Tables,2024-10-15T18:39:29.313+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6283,Fix the Invalid or Missing CSRF Token in the Legacy UI,2024-10-31T05:44:08.002+1100,Access control and accounts,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6287,Exception Propagation Issue in ServiceContext.getRegisteredComponent Method,2024-11-21T17:15:05.153+1100,Scheduling sessions and service lifecycle,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6292,Changes to Liquibase files breaks  OpenMRS startup,2025-01-28T05:08:12.911+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6295,Liquibase unable to execute changesets with relative paths in configuration directory starting in 2.7.x,2025-02-01T02:14:41.838+1100,Deployment configuration and upgrades,Historical expansion,Yes,Yes,Medium,Medium,Medium
+TRUNK-6313,patient_identifer_type audit table not generating,2025-03-02T19:06:35.286+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6315,Remove Primary Key on the liquibasechangelog table,2025-03-08T07:12:26.781+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Uncertain,Medium
+TRUNK-6331,Multipart File uploads fails on core 2.5.x with 500 error after XSSFIlter,2025-04-10T11:15:19.206+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6340,Legacy UI does not load after initial setup when using Jetty with legacyui module present,2025-05-14T00:54:20.543+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Low
+TRUNK-6341,CustomResourceLoader should provide ability to properly match locales,2025-05-14T03:37:40.000+1000,Localisation and presentation,Original primary cohort,Yes,Yes,Low,Medium,Low
+TRUNK-6356,getConceptReferenceRange() should take into account the reference range defined in the concept,2025-06-13T06:12:58.519+1000,Observations and clinical data,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6358,Hibernate 3.6+ @Lob String Fields Cause “Bad value for type long” Error on PostgreSQL,2025-06-24T03:20:43.429+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6363,Fix slow context refresh when using Autowired on openmrs services,2025-06-26T19:00:58.368+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6367,"Spring bean requires OPENMRS_APPLICATION_DATA_DIRECTORY prematurely, breaking default fallback behavior",2025-07-04T00:05:42.281+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6381,Error upgrading from 2.6.15 to 2.8.0-alpha,2025-07-22T22:30:43.722+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6382,@Transactional must work on classes without interface,2025-07-23T19:21:03.530+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6386,Issues with Audit tables Generation,2025-07-25T19:01:27.209+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6408,Fix java.net.BindException: no port available in range when using kubernetes as cache.stack,2025-08-19T22:21:50.403+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6411,Drug Ingredients do not actually get saved to the database,2025-08-23T04:06:56.754+1000,Observations and clinical data,Original primary cohort,Yes,Yes,High,High,Uncertain
+TRUNK-6414,"Obs.setValueAsString() should allow ""blank"" strings",2025-08-27T05:01:50.536+1000,Observations and clinical data,Original primary cohort,Yes,Yes,Medium,Low,Low
+TRUNK-6432,Fix encounter API bug and improve performance,2025-09-18T00:51:15.526+1000,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,Medium,Low
+TRUNK-6449,Upgrading to 2.8.x fails in an implementation has existing providermanagement provider roles,2025-10-23T00:39:29.950+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6450,Deleting a role with a parent temporarily breaks some parts of the application,2025-10-23T02:03:43.593+1100,Access control and accounts,Original primary cohort,Yes,Yes,Medium,Medium,Low
+TRUNK-6457,Core DAO authenticate method fails to retrieve global properties,2025-10-28T07:27:36.202+1100,Access control and accounts,Original primary cohort,Yes,Yes,Medium,High,Medium
+TRUNK-6463,Problem editing existing Complex Obs with the new Local File Storage Service,2025-11-06T03:12:22.570+1100,Observations and clinical data,Original primary cohort,Yes,Yes,Medium,High,High
+TRUNK-6472,ImageHandler duplicates key when resaving a complex obs,2025-11-11T02:19:05.661+1100,Observations and clinical data,Original primary cohort,Yes,Yes,Medium,High,Medium
+TRUNK-6474,Complex Obs Handler should trim data key,2025-11-14T05:03:00.712+1100,Observations and clinical data,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6482,Continue startup even if scheduler fails to schedule task,2025-11-28T21:38:13.968+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,High
+TRUNK-6498,Support ParameterizedType in Reflect#isSuperClass,2025-12-13T03:51:57.560+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6519,RoleValidator throws NPE when validating Role with null role name,2026-01-21T04:18:18.758+1100,Access control and accounts,Original primary cohort,Yes,Yes,Medium,Low,Low
+TRUNK-6528,PatientService find patients by identifier does not excluded voided identifiers,2026-01-30T04:48:08.939+1100,Patients encounters and programs,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6536,Replace string-concatenation in queries across the DAOs,2026-02-07T02:59:23.653+1100,Access control and accounts,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6541,ValidateUtil.validate throws UnexpectedRollbackException on validation errors,2026-02-11T08:39:21.555+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Medium,Medium,Low
+TRUNK-6542,Editing observations should copy reference ranges,2026-02-11T09:11:37.935+1100,Observations and clinical data,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6576,Drugs should reject a dose of <= 0 units,2026-02-27T00:12:48.581+1100,Observations and clinical data,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6578,Fix thread-safety issue in HibernateContextDAO by using ThreadLocal for session participation flag,2026-02-28T23:07:13.209+1100,Scheduling sessions and service lifecycle,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6579,"Global property editors from OpenmrsBindingInitializer are not loading in platform 3.x, causing typeMismatch errors in module controllers",2026-03-01T04:43:45.238+1100,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,Medium,High
+TRUNK-6581,"When voiding a visit, its encounters should be voided in reverse-chronological order",2026-03-05T06:13:28.293+1100,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6582,Use SecureRandom for user activation key generation,2026-03-12T17:20:34.946+1100,Access control and accounts,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6590,Both /openmrs and /openmrs/ return 404,2026-03-23T22:42:40.221+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Low
+TRUNK-6594,Correct Logger class initialization in PatientValidator,2026-03-27T23:04:53.245+1100,Localisation and presentation,Original primary cohort,Yes,Yes,Low,Low,Low
+TRUNK-6596,"Patient should be allowed to have duplicate identifier at a different location unless behavior ""UNIQUE""",2026-03-28T05:05:25.819+1100,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,High,Medium
+TRUNK-6597,Openmrs webapp installation through jetty returns 404,2026-03-28T09:19:41.728+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Uncertain
+TRUNK-6601,Incorrect handling of infinite bounds in DoubleRange when appending range string,2026-03-30T17:05:20.125+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Low,Low,Low
+TRUNK-6607,Validate required user fields before password validation in UserServiceImpl,2026-04-05T23:58:05.010+1000,Access control and accounts,Original primary cohort,Yes,Yes,Medium,Medium,Low
+TRUNK-6621,add null guard to purgeVisit to prevent NullPointerException on null input,2026-04-22T04:25:19.880+1000,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,Low,Low
+TRUNK-6634,"Liquibase changesets with dbms=""mysql"" are silently skipped on MariaDB",2026-05-08T21:57:14.575+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6643,Initial setup with MariaDB Driver does not work,2026-05-27T22:45:26.653+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6644,"On initial setup, the footer can hide continue button",2026-05-27T22:47:19.240+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Low,Low
+TRUNK-6645,Setup wizard loses database password mid-flow → install connects as root with no password,2026-05-27T23:27:22.101+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6674,"Saving a drug order with duration unit ""Minutes"" fails with HTTP 500 — Duration does not recognize updated CIEL SNOMED code 1156209001",2026-07-03T03:42:21.933+1000,Observations and clinical data,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6675,Module is not updated when omod changes,2026-07-07T19:23:44.293+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6679,Restore cache lifetimes lost in the EhCache to Infinispan migration,2026-07-16T01:53:58.739+1000,Caching search and metadata,Original primary cohort,Yes,Yes,Uncertain,Medium,Medium
+TRUNK-6680,Fix associations that silently became EAGER in the hbm.xml to JPA annotation migration,2026-07-16T01:54:11.267+1000,Caching search and metadata,Original primary cohort,Yes,Yes,Uncertain,Medium,Medium
+TRUNK-6681,getLocations(LocationSearchCriteria) loads and filters the entire location table in memory,2026-07-16T01:54:20.712+1000,Caching search and metadata,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6682,Complex obs storage abstraction performs redundant exists/metadata calls per read,2026-07-16T01:54:26.017+1000,Observations and clinical data,Original primary cohort,Yes,Yes,Medium,Medium,Low
+TRUNK-6683,Drug search runs a redundant concept-name full-text query when a concept is specified,2026-07-16T01:54:30.868+1000,Caching search and metadata,Original primary cohort,Yes,Yes,Medium,Low,Low
+TRUNK-6684,Location.childLocations gained unintended orphanRemoval=true in the JPA migration,2026-07-16T01:54:32.753+1000,Caching search and metadata,Original primary cohort,Yes,Yes,Uncertain,High,High
+TRUNK-6685,Patient identifier search no longer includes the identifierType field,2026-07-16T01:54:35.782+1000,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6686,Restore relevance weighting in patient search lost in the Hibernate Search 6 migration,2026-07-16T01:54:38.223+1000,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6687,Patient search scans its full hit set repeatedly due to the SearchQueryUnique dedupe pre-pass,2026-07-16T01:54:40.787+1000,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,Medium,High
+TRUNK-6688,Circular class initialization in ServiceContext logging path fails under Java 25,2026-07-16T07:46:59.146+1000,Scheduling sessions and service lifecycle,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6695,Make ServiceContext's service registry thread-safe,2026-07-18T03:26:39.115+1000,Scheduling sessions and service lifecycle,Original primary cohort,Yes,Yes,Uncertain,Medium,Uncertain
+TRUNK-6718,Properly handle InterruptedException instead of swallowing it in thread/daemon code,2026-07-21T07:38:07.270+1000,Scheduling sessions and service lifecycle,Original primary cohort,Yes,Yes,Uncertain,Uncertain,Uncertain
+TRUNK-6719,Fix reference-equality String comparison in NameSupport.updateLayoutTemplates,2026-07-21T07:38:16.210+1000,Caching search and metadata,Original primary cohort,Yes,Yes,Medium,Low,Low
+TRUNK-6769,"getGlobalPropertyValue rejects a null default value, breaking WebUtil.formatDate for TIMESTAMP and TIME",2026-08-11T00:43:58.995+1000,API parsing and utilities,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6771,"ConfigUtil's global property cache is unsynchronized, never cleared, and caches missing properties permanently",2026-08-12T00:45:00.274+1000,Caching search and metadata,Original primary cohort,Yes,Yes,Uncertain,Medium,Medium
+TRUNK-6776,"@Authorized is not resolved through overridden methods, silently disabling privilege checks",2026-08-18T00:43:48.461+1000,Access control and accounts,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6778,2.9.x startup failure - Table 'jobrunr_jobs' already exists,2026-08-18T01:54:37.700+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6786,NameSupport global property listener watches the wrong property name,2026-08-27T05:45:10.611+1000,Caching search and metadata,Original primary cohort,Yes,Yes,Medium,Medium,Low
+TRUNK-6809,DatabaseUpdater.executeChangelog: unrun-changeset status check runs without the module resource accessor,2026-09-25T00:59:06.113+1000,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6810,Stop API cache fills from invalidating other nodes' entries in cluster mode,2026-09-26T00:32:33.314+1000,Caching search and metadata,Original primary cohort,Yes,Yes,Medium,Medium,Low
+TRUNK-6815,OrderService#saveOrder and DiagnosisService#save do not serialize dirty custom-datatype attribute values,2026-09-29T07:10:43.841+1000,Observations and clinical data,Original primary cohort,Yes,Yes,Medium,High,Medium
+TRUNK-6816,Setup wizard drops apostrophes from translated messages and leaves {0} unfilled after them (MessageFormat quoting),2026-09-30T03:30:45.271+1000,Localisation and presentation,Original primary cohort,Yes,Yes,Low,Low,Low
+TRUNK-6818,Context.closeSession() closes Hibernate sessions it did not open,2026-10-03T06:31:53.275+1000,Scheduling sessions and service lifecycle,Original primary cohort,Yes,Yes,Medium,Medium,High
+TRUNK-6819,Scheduled jobs fail at startup because the JobRunr job server starts before OpenMRS is ready,2026-10-07T01:12:09.160+1100,Scheduling sessions and service lifecycle,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6820,"DWR logs ""Attribute moduleId must be declared"" errors for dwr-modules.xml on startup",2026-10-07T01:12:12.653+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Medium,Low,Low
+TRUNK-6822,Shutdown fails with NoClassDefFoundError in OpenmrsClassLoader and dumps Hibernate query statistics at INFO,2026-10-07T22:23:10.332+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Low,Low
+TRUNK-6823,"Since TRUNK-6799, privilege failures no longer throw APIAuthenticationException, so REST returns 500 instead of 401/403",2026-10-09T19:29:37.298+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6824,Request paths with a repeated slash fail with 500 on core 3.0,2026-10-09T19:30:15.065+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6826,Request paths with a trailing slash find no handler on core 3.0,2026-10-12T05:56:53.311+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6827,SaveDbEvent and DeleteDbEvent are not published for created and deleted entities,2026-10-14T00:55:03.317+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6828,The Transifex pull fills every locale's messages file with untranslated English,2026-10-14T02:31:16.266+1100,Localisation and presentation,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6829,"Docker image: OMRS_EXTRA_* property names are lowercased, so case-sensitive runtime properties can't be set",2026-10-14T07:02:55.058+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6830,Docker image: duplicate OMRS_EXTRA_* keys resolve differently on first install and on later starts,2026-10-14T07:09:15.532+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Uncertain
+TRUNK-6831,Docker image: echo -e interprets backslashes in OMRS_EXTRA_* values,2026-10-14T07:11:29.781+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6832,Docker image: OMRS_DB_* (and OMRS_CONFIG_*) connection settings only apply on first install,2026-10-14T07:13:32.378+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6833,Backport TRUNK-6508 Docker startup fixes (stale modules/owa/configuration) to 2.8.x,2026-10-14T07:16:12.450+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6834,OMRS_JAVA_SERVER_OPTS / OMRS_JAVA_MEMORY_OPTS are written unquoted into setenv.sh and re-expanded by the shell,2026-10-14T07:17:36.315+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Uncertain,Medium,Medium
+TRUNK-6835,Docker image: server and extra properties are written without Java properties escaping (e.g. a backslash in the DB password),2026-10-14T07:18:53.324+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6836,"ProgramValidator evicts the program being saved, so saving a program from the session fails on Hibernate 7",2026-10-14T23:31:08.076+1100,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6839,openmrs-core image: don't delete modules/owa/configuration/frontend folders that are mount points,2026-10-15T06:19:47.372+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,High
+TRUNK-6841,OpenmrsPropertyConfig ignores runtime properties files not located at <appdata>/openmrs-runtime.properties,2026-10-17T02:31:36.019+1100,Deployment configuration and upgrades,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6842,Voiding an encounter does not void its encounter providers (openmrs-core),2026-10-17T08:15:32.228+1100,Patients encounters and programs,Original primary cohort,Yes,Yes,Uncertain,High,Medium
+TRUNK-6843,Fix operator precedence in getRefByUuid() exception message,2026-10-17T18:27:13.026+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Low,Low,Low
+TRUNK-6847,DateUtil.parseDatetimeString silently changes invalid datetimes and drops seconds,2026-10-21T02:59:50.880+1100,Observations and clinical data,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6848,Obs.setValueAsString accepts invalid dates and times for DT and TM datatypes and silently stores different values,2026-10-21T03:04:11.672+1100,Observations and clinical data,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6852,"JobRunr scheduler: legacy tasks stop recurring, and leaked worker sessions hold DB locks",2026-10-24T00:52:52.501+1100,Scheduling sessions and service lifecycle,Original primary cohort,Yes,Yes,Medium,Medium,High
+TRUNK-6853,Avoid unboxing NullPointerException when PersonName.voided is null in PersonNameValidator,2026-10-24T02:21:31.124+1100,Patients encounters and programs,Original primary cohort,Yes,Yes,Medium,Medium,Uncertain
+TRUNK-6854,Match core role and privilege names case-insensitively when purging roles and privileges,2026-10-24T04:38:45.952+1100,Access control and accounts,Original primary cohort,Yes,Yes,High,High,High
+TRUNK-6857,GZIPFilter sends the wrong Content-Length for large responses; rewrite GZIPResponseWrapper and GZIPResponseStream,2026-10-28T01:04:24.113+1100,API parsing and utilities,Original primary cohort,Yes,Yes,Medium,Medium,Medium
+TRUNK-6863,CacheInvalidation.clearLocally can leave a stale entry cached by a load that raced the clear,2026-10-30T20:36:37.857+1100,Access control and accounts,Original primary cohort,Yes,Yes,High,High,High

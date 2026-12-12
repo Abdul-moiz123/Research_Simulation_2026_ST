@@ -1,9 +1,9 @@
 import csv
 import json
-from collections import Counter
 import shutil
 import subprocess
 import sys
+from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -11,32 +11,23 @@ import altair as alt
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
-METHODS = {
-    "Uniform": "uniform",
-    "Report count": "report_count",
-    "Severity weighted": "severity_weighted",
-}
+METHODS = {"Uniform": "uniform", "Report count": "report_count", "Severity weighted": "severity_weighted"}
 
 
 def run_simulation():
     with TemporaryDirectory() as directory:
         work = Path(directory)
-        for name in ("fixed_endpoint.py", "inputs.json"):
+        for name in ("simulation.py", "primary_cohort.csv", "sensitivity_cohort.csv"):
             shutil.copyfile(ROOT / name, work / name)
-        subprocess.run(
-            [sys.executable, str(work / "fixed_endpoint.py")],
-            check=True, capture_output=True, timeout=30,
-        )
-        with (work / "fixed_endpoint_results.csv").open(encoding="utf-8", newline="") as source:
-            return list(csv.DictReader(source))
+        subprocess.run([sys.executable, str(work / "simulation.py")], check=True, capture_output=True, timeout=30)
+        with (work / "simulation_results.csv").open(encoding="utf-8", newline="") as file:
+            return list(csv.DictReader(file))
 
 
 def show_pareto():
-    data = json.loads((ROOT / "inputs.json").read_text(encoding="utf-8"))
-    excluded = set(data["primary_exclusions"])
-    ratings = data["ratings"]["October baseline"]
-    selected = [row for row in data["rows"] if row["id"] not in excluded]
-    counts = Counter(row["group"] for row in selected if ratings[row["id"]] == "High")
+    with (ROOT / "primary_cohort.csv").open(encoding="utf-8-sig", newline="") as file:
+        selected = list(csv.DictReader(file))
+    counts = Counter(row["group"] for row in selected if row["reference_severity"] == "High")
     groups = sorted({row["group"] for row in selected}, key=lambda group: (-counts[group], group))
     total = sum(counts.values())
     cumulative = 0
@@ -44,21 +35,17 @@ def show_pareto():
     for group in groups:
         cumulative += counts[group]
         rows.append({"Area": group, "High reports": counts[group], "Cumulative share": cumulative / total})
-
     top_two = sum(counts[group] for group in groups[:2])
-    st.info(f"**RQ1 finding:** {groups[0]} and {groups[1].lower()} account for "
-            f"**{top_two} of {total} High reports ({top_two / total:.1%})**.")
     st.subheader("RQ1 | Where high-severity reports were concentrated")
-    st.caption("Pareto chart for the 97-report primary cohort using the October baseline ratings.")
+    st.info(f"{groups[0]} and {groups[1].lower()} account for {top_two} of {total} High reports ({top_two / total:.1%}).")
+    st.caption("Pareto chart for the 347-report primary cohort, using legacy reference and agreed historical ratings.")
     base = alt.Chart(alt.Data(values=rows)).encode(
         x=alt.X("Area:N", sort=groups, title=None, axis=alt.Axis(labelAngle=-30, labelLimit=230)),
-        tooltip=[alt.Tooltip("Area:N"), alt.Tooltip("High reports:Q"),
-                 alt.Tooltip("Cumulative share:Q", format=".1%")],
+        tooltip=["Area:N", "High reports:Q", alt.Tooltip("Cumulative share:Q", format=".1%")],
     )
-    bars = base.mark_bar(color="#4188B8").encode(y=alt.Y("High reports:Q"))
+    bars = base.mark_bar(color="#4188B8").encode(y="High reports:Q")
     line = base.mark_line(point=True, color="#E19646").encode(
-        y=alt.Y("Cumulative share:Q", scale=alt.Scale(domain=[0, 1]),
-                axis=alt.Axis(format="%"))
+        y=alt.Y("Cumulative share:Q", scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format="%"))
     )
     st.altair_chart(alt.layer(bars, line).resolve_scale(y="independent").properties(height=300))
 
@@ -66,13 +53,23 @@ def show_pareto():
 def main():
     st.set_page_config(page_title="OpenMRS Testing Simulation", layout="wide")
     st.title("OpenMRS Testing Simulation")
-    st.markdown("How much does bug severity add when the testing budget stays the same?")
-    st.caption("Abdul Moiz and Ghulam Mohiuddin · University of Karachi")
+    st.caption("Hussain Allawi Saleem, Abdul Moiz and Ghulam Mohiuddin | University of Karachi")
+    st.markdown("How much does defect severity add when the testing budget stays the same?")
+    for column, (label, value) in zip(st.columns(3), (("Reports screened", 1147), ("Primary reports", 347), ("Sensitivity reports", 391))):
+        column.metric(label, value)
     with st.sidebar:
         st.header("Scenario")
-        cohort = st.selectbox("Reports in cohort", (97, 100))
-        holdout = st.selectbox("Later reports used for evaluation", (30, 50, 20))
-        labels = st.selectbox("Ratings used to set priorities", ("October baseline", "Abdul Moiz", "Ghulam Mohiuddin"))
+        validation = st.selectbox("Validation design", ("Fixed chronological holdout", "Chronological validation blocks"))
+        if validation == "Fixed chronological holdout":
+            cohort = st.selectbox("Reports in cohort", (347, 391))
+            holdout = st.selectbox("Later reports used for evaluation", (30, 50, 20))
+            training = 0
+        else:
+            cohort = 347
+            training = st.selectbox("Earlier reports used for training", (174, 217, 260, 303))
+            holdout = 44 if training == 303 else 43
+        options = ("Abdul Moiz", "Ghulam Mohiuddin") if cohort == 391 else ("Reference", "Abdul Moiz", "Ghulam Mohiuddin")
+        labels = st.selectbox("Ratings used to set priorities", options)
         coefficient = st.selectbox("Detection coefficient", (0.03, 0.01, 0.06))
         difficulty = st.selectbox("Detection multiplier", (1.0, 0.5))
         if st.button("Run simulation", type="primary"):
@@ -81,30 +78,35 @@ def main():
             except (OSError, subprocess.SubprocessError):
                 st.session_state.pop("results", None)
                 st.error("The simulation could not complete. Check that the program and data files are present.")
-    st.caption("All strategies use 100 relative testing-effort units. Results are expected detections from a retrospective simulation.")
+    st.caption("All strategies use 100 relative effort units. Expected detections are modeled, with no observed testing effort or detection outcomes.")
     if "results" not in st.session_state:
-        st.info("Select Run simulation. The defaults reproduce the October baseline row in Table III.")
+        st.info("Select Run simulation to calculate the scenarios.")
         return
-
     records = st.session_state["results"]
     result = next(row for row in records if (
-        int(row["cohort"]), int(row["evaluation"]), row["training_labels"],
-        float(row["k"]), float(row["d"]),
-    ) == (cohort, holdout, labels, coefficient, difficulty))
-    st.caption(f'{result["training"]} earlier reports set priorities. {holdout} later reports were evaluated, including {result["high"]} rated High in the fixed October reference set.')
+        row["validation"] == validation and int(row["cohort"]) == cohort and int(row["evaluation"]) == holdout
+        and row["training_labels"] == labels and float(row["k"]) == coefficient and float(row["d"]) == difficulty
+        and (not training or int(row["training"]) == training)
+    ))
+    st.caption(f'{result["training"]} earlier reports set priorities. {holdout} later reports were evaluated, including {result["high"]} reference-high reports.')
     gain = float(result["severity_minus_count"])
-    st.info(f"**RQ3 finding:** Severity weighting changed expected high-risk detections "
-            f"by **{gain:+.3f} per simulated run** versus report counts alone.")
     st.subheader("RQ3 | Expected high-risk detections per simulated run")
+    st.info(f"Severity weighting changes expected detections by {gain:+.3f} per run versus report-count allocation.")
     for column, (name, key) in zip(st.columns(3), METHODS.items()):
         column.metric(name, f'{float(result[key]):.3f}')
-    st.metric("Severity weighting gain over report count", f'{float(result["severity_minus_count"]):+.3f}')
-    st.bar_chart(
-        [{"Strategy": name, "Expected detections": float(result[key])} for name, key in METHODS.items()],
-        x="Strategy", y="Expected detections", horizontal=True,
-    )
+    st.bar_chart([{"Strategy": name, "Expected detections": float(result[key])} for name, key in METHODS.items()],
+                 x="Strategy", y="Expected detections", horizontal=True)
+    relevant = [row for row in records if row["validation"] == validation and int(row["cohort"]) == cohort and row["training_labels"] == labels]
+    positive = sum(float(row["severity_minus_count"]) > 1e-12 for row in relevant)
+    st.metric("Positive severity-weighting comparisons", f"{positive}/{len(relevant)}")
     st.download_button("Download this scenario (CSV)", ",".join(result) + "\n" + ",".join(result.values()) + "\n", "openmrs_scenario.csv", "text/csv")
     show_pareto()
+    with st.expander("RQ2 | Can we assess stability across releases?"):
+        st.write("Release stability could not be determined. Report dates allow descriptive trends, but reliable release assignments and comparable testing exposure are unavailable.")
+        with (ROOT / "primary_cohort.csv").open(encoding="utf-8-sig", newline="") as file:
+            years = Counter(row["timestamp"][:4] for row in csv.DictReader(file))
+        st.bar_chart([{"Year": year, "Selected reports": count} for year, count in sorted(years.items())], x="Year", y="Selected reports")
+        st.caption("Counts describe selected reports; they do not measure release-level failure rates.")
 
 
 if __name__ == "__main__":
