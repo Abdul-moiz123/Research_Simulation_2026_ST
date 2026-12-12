@@ -1,0 +1,52 @@
+{
+  "training_reports": 341,
+  "benchmark_cases": 6,
+  "benchmark_groups": 5,
+  "test_slots": 3,
+  "observed_faults_detected": 6,
+  "results": [
+    {
+      "policy": "Uniform",
+      "test_slots": 3,
+      "expected_high_detections": 1.2974999999999997,
+      "expected_total_detections": 3.0000000000000036,
+      "expected_method_seconds": 10.143714999999982,
+      "probability_at_least_one_high": 0.9,
+      "high_detection_distribution": {
+        "0": 0.09999999999999999,
+        "1": 0.535,
+        "2": 0.33250000000000013,
+        "3": 0.0325
+      }
+    },
+    {
+      "policy": "Report count",
+      "test_slots": 3,
+      "expected_high_detections": 1.3685123719879162,
+      "expected_total_detections": 3.0000000000000018,
+      "expected_method_seconds": 11.541824529659369,
+      "probability_at_least_one_high": 0.9228113868481903,
+      "high_detection_distribution": {
+        "0": 0.0771886131518097,
+        "1": 0.5166703106543156,
+        "2": 0.3665811672480233,
+        "3": 0.039559908945851464
+      }
+    },
+    {
+      "policy": "Severity weighted",
+      "test_slots": 3,
+      "expected_high_detections": 1.4283531242719258,
+      "expected_total_detections": 2.9999999999999987,
+      "expected_method_seconds": 11.155134936999211,
+      "probability_at_least_one_high": 0.9339632319191526,
+      "high_detection_distribution": {
+        "0": 0.06603676808084732,
+        "1": 0.4885946193750282,
+        "2": 0.39634733273547484,
+        "3": 0.04902127980864964
+      }
+    }
+  ],
+  "interpretation": "Exact retrospective replay of equal numbers of automated test executions using measured detection outcomes; test runtimes differ. No inference about equal wall-clock budgets or human testing effectiveness. Training excludes benchmark IDs but is not chronological for this auxiliary experiment. Combined fault variant may have interactions; one selected test per fault mechanism."
+}

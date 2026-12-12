@@ -1,0 +1,7 @@
+﻿issue_id,group,severity,baseline,fault,detected,baseline_test_seconds,fault_test_seconds
+TRUNK-4036,Caching search and metadata,Medium,Passed,Assertion failure,True,14.585,13.873
+TRUNK-4238,API parsing and utilities,Medium,Passed,Assertion failure,True,0.162,0.182
+TRUNK-4267,Scheduling sessions and service lifecycle,Low,Passed,Assertion failure,True,0.238,0.047
+TRUNK-5112,Patients encounters and programs,High,Passed,Assertion failure,True,2.661,3.126
+TRUNK-6542,Observations and clinical data,High,Passed,Assertion failure,True,0.934,0.873
+TRUNK-6576,Observations and clinical data,High,Passed,Assertion failure,True,0.133,0.132

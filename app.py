@@ -38,7 +38,7 @@ def show_pareto():
     top_two = sum(counts[group] for group in groups[:2])
     st.subheader("RQ1 | Where high-severity reports were concentrated")
     st.info(f"{groups[0]} and {groups[1].lower()} account for {top_two} of {total} High reports ({top_two / total:.1%}).")
-    st.caption("Pareto chart for the 347-report primary cohort, using legacy reference and agreed historical ratings.")
+    st.caption("Pareto chart for the 347-report primary cohort, using the operational reference ratings.")
     base = alt.Chart(alt.Data(values=rows)).encode(
         x=alt.X("Area:N", sort=groups, title=None, axis=alt.Axis(labelAngle=-30, labelLimit=230)),
         tooltip=["Area:N", "High reports:Q", alt.Tooltip("Cumulative share:Q", format=".1%")],
@@ -48,6 +48,30 @@ def show_pareto():
         y=alt.Y("Cumulative share:Q", scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format="%"))
     )
     st.altair_chart(alt.layer(bars, line).resolve_scale(y="independent").properties(height=300))
+
+
+def show_benchmark():
+    summary = json.loads((ROOT / "equal_budget_results.json").read_text(encoding="utf-8"))
+    with (ROOT / "verified_benchmark_outcomes.csv").open(encoding="utf-8-sig", newline="") as file:
+        rows = list(csv.DictReader(file))
+    st.header("Automated fault-detection benchmark")
+    for column, (label, value) in zip(st.columns(3), (("Baseline tests passed", sum(row["baseline"] == "Passed" for row in rows)),
+                                                     ("Seeded faults detected", summary["observed_faults_detected"]),
+                                                     ("Equal test slots", summary["test_slots"]))):
+        column.metric(label, value)
+    st.caption("Six report-linked tests were executed on a fixed OpenMRS revision and an isolated fault-seeded variant. The three-slot allocation comparison replays observed test outcomes.")
+    results = summary["results"]
+    for column, result in zip(st.columns(3), results):
+        column.metric(result["policy"], f'{round(result["expected_high_detections"], 6):.3f}',
+                      f'{result["probability_at_least_one_high"]:.2%} probability of at least one High detection')
+    st.bar_chart([{"Strategy": row["policy"], "Expected High detections": row["expected_high_detections"]} for row in results],
+                 x="Strategy", y="Expected High detections", horizontal=True)
+    st.dataframe([{"Issue": row["issue_id"], "Consequence": row["severity"], "Baseline": row["baseline"],
+                   "Fault variant": row["fault"], "Fault test seconds": float(row["fault_test_seconds"])}
+                  for row in rows], hide_index=True)
+    st.caption("Equal test counts; observed method runtimes differ. The six cases cover five groups and the replay does not establish equal wall-clock effectiveness.")
+    st.download_button("Download verified test outcomes (CSV)", (ROOT / "verified_benchmark_outcomes.csv").read_bytes(),
+                       "verified_benchmark_outcomes.csv", "text/csv")
 
 
 def main():
@@ -78,9 +102,10 @@ def main():
             except (OSError, subprocess.SubprocessError):
                 st.session_state.pop("results", None)
                 st.error("The simulation could not complete. Check that the program and data files are present.")
-    st.caption("All strategies use 100 relative effort units. Expected detections are modeled, with no observed testing effort or detection outcomes.")
+    st.caption("Chronological simulation: all strategies use 100 relative effort units and modeled detection probabilities.")
     if "results" not in st.session_state:
         st.info("Select Run simulation to calculate the scenarios.")
+        show_benchmark()
         return
     records = st.session_state["results"]
     result = next(row for row in records if (
@@ -107,6 +132,7 @@ def main():
             years = Counter(row["timestamp"][:4] for row in csv.DictReader(file))
         st.bar_chart([{"Year": year, "Selected reports": count} for year, count in sorted(years.items())], x="Year", y="Selected reports")
         st.caption("Counts describe selected reports; they do not measure release-level failure rates.")
+    show_benchmark()
 
 
 if __name__ == "__main__":
